@@ -1,0 +1,7 @@
+The python file file provided calculates the multivariate low degree extension of the function f that has inputs {0, 1}^v. The algorithm is implemented using the algorithm detailed in https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.pdf , specifically pages 29-31.
+
+Usage:
+python3 lde_calculator.py {path_to_input_file} {field_order_p}
+
+- the details of the input file are given in the example file input.txt .
+- the field order p should be bigger than 2^v, the number of possible inputs for f, and bigger than the biggest output of f. You can simply use some big prime number that satisfies both conditions trivially for minimal increase in runtime.

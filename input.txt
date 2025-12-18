@@ -1,0 +1,18 @@
+1, 1, 2, 4
+0, 4
+
+Only the first two lines matter in the input file. For this specific case, the input looks like
+
+	    0     1     <- x1 values
+	  |----|----|
+	  | 1  | 2  |
+	0 |    |    |
+	  |----|----|
+	  | 1  | 4  |
+	1 |    |    |
+	  |----|----|
+	^
+	|
+	x0 values
+
+And the input vector is (x0 = 0, x1 = 4) 
